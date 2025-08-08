@@ -1,0 +1,47 @@
+HTML - HYPER TEXT MARK UP LANGUAGAE
+     STRUCTURE WEB CONTENT USING THE TAGS.
+     TAGS DEFINE headings,paragraphs,links and more
+
+css - cascading style sheets
+    it styles web contennt ,chnaging colors
+    fonts and layouts
+
+javascript - it adds interactivity and dynamic features to websites
+
+
+
+
+
+html basics
+    - buliding blocks  of html
+    - html document STRUCTURE
+    - text formatting
+    - creating lists
+    - hyperlinks in html 
+
+
+
+Tags - are like instructions for the browser are enclosed in the angular brackets,like <tagname>
+It tells the browser how to display the content on the webpages .
+
+<tags> 
+
+
+
+<a href="htp://Google.com">t Go To Google </a>
+
+1.opening tag  - <a href="http://Google.com">
+2. clsoing tag - </a>
+
+
+
+Attributes : 
+Html are used to provide an additional infromation to the tags
+example :  href="htp://Google.com"
+
+
+element : all things in blw opening tag and closing tag
+
+
+html documnet structure 
+<
